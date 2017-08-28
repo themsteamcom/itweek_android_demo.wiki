@@ -1,6 +1,6 @@
 ## API адрес
 
-https://itweekandroiddemo.herokuapp.com/
+`https://itweekandroiddemo.herokuapp.com/`
 
 Обязательно в Header должно быть следующее поле:
 `Content-Type`: `application/json`
@@ -120,3 +120,7 @@ POST `/profile`
     ]
 }
 ```
+
+## Адрес профиля
+
+`https://itweekandroiddemo.herokuapp.com/profile/{page_id}`
