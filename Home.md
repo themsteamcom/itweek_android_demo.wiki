@@ -135,3 +135,5 @@ POST `/profile`
 ## Адрес профиля
 
 `https://itweekandroiddemo.herokuapp.com/profile/{page_id}`
+
+Например: https://itweekandroiddemo.herokuapp.com/profile/ktw34bwvc0xk
