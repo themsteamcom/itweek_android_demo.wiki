@@ -67,11 +67,38 @@ POST `/signin`
 }
 ```
 
-## Получить профиль
+## Получить свой профиль
 
 GET `/profile`
 
 ### Запрос
+
+### Ответ
+
+```json
+{
+    "user_id" : "string",
+    "firstName" : "string",
+    "lastName" : "string",
+    "middleName" : "string",
+    "contacts" : [ 
+        {
+            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin)",
+            "url" : "string" 
+        } 
+    ],
+    "page_id" : "string",
+    "page_url" : "string"
+}
+```
+
+## Получить профиль пользователя
+
+GET `/profile/{page_id}`
+
+### Запрос
+
+`page_id` - идентификатор страницы
 
 ### Ответ
 
@@ -134,6 +161,6 @@ POST `/profile`
 
 ## Адрес профиля
 
-`https://itweekandroiddemo.herokuapp.com/profile/{page_id}`
+`https://itweekandroiddemo.herokuapp.com/public/{page_id}`
 
-Например: https://itweekandroiddemo.herokuapp.com/profile/ktw34bwvc0xk
+Например: https://itweekandroiddemo.herokuapp.com/public/ktw34bwvc0xk
