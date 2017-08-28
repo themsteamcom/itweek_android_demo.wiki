@@ -12,7 +12,7 @@ https://itweekandroiddemo.herokuapp.com/
 ## Ошибки
 ```json
 {
-  'error' : 'message'
+  "error" : "message"
 }
 ```
 
@@ -24,15 +24,15 @@ POST `/signup`
 
 ```json
 {
-  'username' : 'string',
-  'password' : 'string'
+  "username" : "string",
+  "password" : "string"
 }
 ```
 ### Ответ
 
 ```json
 {
-  'token' : 'string'
+  "token" : "string"
 }
 ```
 
@@ -44,15 +44,15 @@ POST `/signin`
 
 ```json
 {
-  'username' : 'string',
-  'password' : 'string'
+  "username" : "string",
+  "password" : "string"
 }
 ```
 ### Ответ
 
 ```json
 {
-  'token' : 'string'
+  "token" : "string"
 }
 ```
 
@@ -120,4 +120,3 @@ POST `/profile`
     ]
 }
 ```
-
