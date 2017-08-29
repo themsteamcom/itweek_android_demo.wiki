@@ -19,6 +19,25 @@
 
 **P.S.** *API бэкенд был написан за короткий срок, поэтому могут быть и будут баги. Пардоньте.*
 
+# Комментарии
+
+## Предлагаемые фреймворки 
+
+* Web-запросы: [Retrofit](square.github.io/retrofit/), [OkHttp3](https://github.com/square/okhttp)
+* Генерация QR-кода: [QRGen](https://github.com/kenglxn/QRGen)
+* Ридер QR-кода: [ZXing](https://github.com/zxing/zxing)
+
+Опционально можно использовать:
+* DI: [Dagger2](https://github.com/google/dagger)
+* MVP: [Moxy](https://github.com/Arello-Mobile/Moxy)
+* [RxJava2](https://github.com/ReactiveX/RxJava) 
+
+## Полезные ссылки
+
+* Clean Architecture: https://github.com/android10/Android-CleanArchitecture
+* http://fernandocejas.com
+* http://android-arsenal.com
+ 
 # API
 
 ## Endpoint
