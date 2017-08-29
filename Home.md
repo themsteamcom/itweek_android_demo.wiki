@@ -95,7 +95,7 @@ GET `/profile`
     "middleName" : "string",
     "contacts" : [ 
         {
-            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin)",
+            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin,email)",
             "url" : "string" 
         } 
     ],
@@ -122,7 +122,7 @@ GET `/profile/{page_id}`
     "middleName" : "string",
     "contacts" : [ 
         {
-            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin)",
+            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin,email)",
             "url" : "string" 
         } 
     ],
@@ -145,7 +145,7 @@ POST `/profile`
     "middleName" : "string",
     "contacts" : [ 
         {
-            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin)",
+            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin,email)",
             "url" : "string" 
         } 
     ],
@@ -164,7 +164,7 @@ POST `/profile`
     "middleName" : "string",
     "contacts" : [ 
         {
-            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin)",
+            "type" : "string, enum(vk,fb,twitter,skype,github,instagram,linkedin,email)",
             "url" : "string" 
         } 
     ]
